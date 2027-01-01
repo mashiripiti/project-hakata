@@ -1,0 +1,24 @@
+name: Cuts of the candidates
+on:
+  push: {branches: [main], paths: [code/cuts.py]}
+  workflow_dispatch: {}
+permissions: {contents: write}
+concurrency: {group: cuts}
+jobs:
+  cuts:                              # selects the candidates from the public question sets, reads the past values at their offices and computes the cuts
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - name: The question sets of ForecastBench, at the commit stated in code/bank.py
+        run: |
+          git clone -q --filter=blob:none --no-checkout https://github.com/forecastingresearch/forecastbench-datasets /tmp/source
+          cd /tmp/source && git sparse-checkout set datasets/question_sets datasets/resolution_sets && git checkout -q "$(sed -n 's/^COMMIT = "\(.*\)"/\1/p' "$GITHUB_WORKSPACE/code/bank.py")"
+      - run: cd code && python3 bank.py /tmp/source && python3 cuts.py --selftest && python3 cuts.py
+      - if: always()
+        run: |
+          git config user.name 'github-actions[bot]' && git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add bank && { git diff --cached --quiet || { git commit -qm "Candidates and their cuts" && git pull -q --rebase origin main && git push -q origin HEAD:main; }; }
