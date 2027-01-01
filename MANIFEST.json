@@ -436,8 +436,8 @@
   {
    "path": "notebooks/Hakata.ipynb",
    "description": "The main calculations, for Google Colab or Jupyter",
-   "bytes": 175391,
-   "sha256": "8899d262e33a4105cc489c2f9b060b9e84cce604347ac9c9079f8177c65911bd"
+   "bytes": 222764,
+   "sha256": "9f3d219ec264ea532a1b9c94fe229d59a71d28a29794775535713f117bc35eff"
   },
   {
    "path": ".github/workflows/checks.yml",
