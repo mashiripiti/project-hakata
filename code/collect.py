@@ -74,15 +74,15 @@ def check(get=receive):
     for q in load("bank/candidates.json"):
         if (q["office"]) in seen: continue
         seen.add(q["office"])
-        for who in ["first source"] + (["second source"] if q["second"] else []):
-            try: past, _, u = read({**q, "date": q["last"]}, who, get, {}); a = observation(past, q["last"], today); ok = a is not None and abs(float(a[0]) - float(q["last_value"])) <= 1e-6 * abs(float(q["last_value"]))
-            except Exception as e: a, ok = f"{type(e).__name__}: {e}"[:120], False
-            rows.append([q["series"], who, "agrees" if ok else "DIFFERS", a, q["last"], q["last_value"]]); print(*rows[-1], flush=True)
+        for who in ["first source"] + (["second source"] if q["second"] else []):       # the first source at the date of the cuts; the second at the last date that it has, compared with the first
+            try: past, _, u = read({**q, "date": q["last"]}, who, get, {}); d, want = (q["last"], q["last_value"]) if who == "first source" else (past[-1][0], dict(given)[past[-1][0]]); given = past if who == "first source" else given; v = dict(past)[d]; ok = abs(float(v) - float(want)) <= 1e-6 * abs(float(want))
+            except Exception as e: v, d, want, ok = f"{type(e).__name__}: {e}"[:120], "", "", False
+            rows.append([q["series"], who, "agrees" if ok else "DIFFERS", v, d, want]); print(*rows[-1], flush=True)
     for s in sorted({q["set"] for q in load("bank/binary.json")}):
         try: code, body = get(ANSWERS.format(s)); have = {(r["source"], str(r["id"])) for r in json.loads(body)["resolutions"]}; miss = [q["key"] for q in load("bank/binary.json") if q["set"] == s and tuple(q["key"].split("/", 1)) not in have]
         except Exception as e: miss = [str(e)]
         rows.append([s, "answer file", "DIFFERS" if miss else "agrees", "", "", ""]); print(*rows[-1][:3], flush=True)
-    with open(OUT + "sources.csv", "w", newline="") as h: w = csv.writer(h, lineterminator="\n"); w.writerow(["series", "source", "state", "value", "date_of_the_cuts", "value_of_the_cuts"]); w.writerows(rows)
+    with open(OUT + "sources.csv", "w", newline="") as h: w = csv.writer(h, lineterminator="\n"); w.writerow(["series", "source", "state", "value", "date", "compared_with"]); w.writerows(rows)
     return sum(r[2] == "DIFFERS" for r in rows)
 def selftest():
     import shutil, tempfile
