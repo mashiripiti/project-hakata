@@ -1,0 +1,21 @@
+name: Key and beacons
+on:
+  push: {branches: [main], paths: [".github/workflows/key.yml", "code/throw.py", "code/beacons.py"]}
+  workflow_dispatch: {}
+permissions: {contents: read}
+jobs:
+  beacons:                           # requests a past value of both beacons and verifies the signatures
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: pip install -q py_ecc==8.0.0 && cd code && python3 beacons.py --check
+  key:                               # tests the key and the instance at IBM and lists the devices. No job is sent and no machine time is used
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q qiskit==2.6.3 qiskit-ibm-runtime==0.53.0 && cd code && python3 throw.py --check
+        env: {IBM_QUANTUM_TOKEN: "${{ secrets.IBM_QUANTUM_TOKEN }}", IBM_QUANTUM_INSTANCE: open-instance}

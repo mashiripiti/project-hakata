@@ -1,0 +1,5 @@
+__pycache__/
+*.olean
+*.bak
+locked/rehearsal_*
+results/rehearsal_*
