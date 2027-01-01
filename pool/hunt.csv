@@ -1,0 +1,17 @@
+range,Chitokwadzima,Kwami,Chirume,Nhokwara,name_chibi_1950,hunt_chibi_1950,sense_chibi_1950,name_korekore_1954,name_zezuru_1954,hunt_korekore_1954,hunt_zezuru_1954
+1,0,0,0,0,Rutswa,yes,game is at hand,"Rutswa, Mushunguro",Rutswa,again,again
+2,0,0,0,1,"Dokwara, Nokwara",no,"tired, kills nothing",Nokwara yo gani,Nokwara,yes,yes
+3,0,0,1,0,Chirume,no,game runs away,Dzwiti roga-ni,Rume roga,yes,no
+4,0,0,1,1,Nokwara i ne chirume,no,hard and without success,Nokwara chirume,Nokwara chirume,yes,yes
+5,0,1,0,0,Kwami,yes,killed outright,Makungu-masika kwami,Kwami yoga,yes,yes
+6,0,1,0,1,Nokwara i na kwami,no,"game seen, no kill",Nokwara kwami,Nokwara na kwami,yes,no
+7,0,1,1,0,Mabge maviri,yes,if the hunter is good,Mabge maviri,Mabge maviri,no,yes
+8,0,1,1,1,Makuru a nokwara,yes,game is near,Mabge maviri nokwara,Mabge maviri nokwara,yes,no
+9,1,0,0,0,Ngwena,unclear,"wounded, hard to track",Rutokwadzima,"Chitokwadzima, Chinanga",yes,yes
+10,1,0,0,1,Makata maviri,yes,there is meat,Nokwara mbiri,Nokwara mbiri,yes,yes
+11,1,0,1,0,Zwirumbghana zwiviri,no,the shot misses,Madzwiti maviri,Madzwiti maviri,yes,no
+12,1,0,1,1,Mutahwana,no,game avoids the hunter,Nokwara mbiri dzi ne chirume,Nokwara mbiri dzi ne chirume,yes,yes
+13,1,1,0,0,Ngwena i no mwana,no,game runs away,Rutokwadzima ngwena,Chitokwadzima chi ne ngwena,yes,yes
+14,1,1,0,1,Nokwara mbiri kwami,no,"wounded, escapes",Nokwara mbiri dzi na kwami,Nokwara mbiri dzi na kwami,no,no
+15,1,1,1,0,Mabge a chitokwadzima,no,no game seen,Matokwadzima ngwena,Matokwadzima ngwena,yes,yes
+16,1,1,1,1,"Zara, Zunga",yes,"an offering first, then a kill",Zaru,Zungamana,again,again

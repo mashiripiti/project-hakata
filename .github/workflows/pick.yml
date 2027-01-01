@@ -1,0 +1,25 @@
+name: Order of the questions
+on:
+  push: {branches: [main], paths: [locked/SHA256SUMS]}
+  schedule: [{cron: "7 * * * *"}]
+  workflow_dispatch: {}
+permissions: {contents: write, actions: read, id-token: write, attestations: write}
+concurrency: {group: pick}
+jobs:
+  pick:                              # computes the order at the moment stated in RULES.md, section 4.2; once
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - run: pip install -q -r code/requirements-ledger.txt py_ecc==8.0.0
+      - id: pick
+        run: cd code && sha256sum -c ../locked/SHA256SUMS && had=$([ -f ../locked/picked.json ] && echo yes || echo no) && python3 pick.py --wait && if [ $had = no ] && [ -f ../locked/picked.json ]; then echo "new=yes" >> "$GITHUB_OUTPUT"; fi
+        env: {GITHUB_TOKEN: "${{ github.token }}"}
+      - if: steps.pick.outputs.new == 'yes'
+        uses: actions/attest@v4
+        with: {subject-path: locked/picked.json}
+      - if: steps.pick.outputs.new == 'yes'
+        run: git pull -q --rebase --autostash origin main && python3 code/ledger.py "Order of the questions" && sh code/save.sh "Order of the questions"

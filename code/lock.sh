@@ -1,0 +1,3 @@
+#!/bin/sh
+# Writes the SHA-256 values of all files that do not change after publication. Run once, before publication.
+cd "$(dirname "$0")" && sha256sum ../RULES.md ../bank/series.json ../bank/pairs.csv ../bank/left_out.csv ../bank/binary.json ../bank/cuts.json ../bank/candidates.json ../bank/candidates.csv ../bank/excluded.csv ../bank/yesno.csv ../pool/falls.csv ../pool/hakata.dmn ../pool/hunt.csv ../lean/Hakata.lean ../lean/Falls.lean ../lean/Questions.lean ../lean/YesNo.lean ../lean/Reading.lean ../lean/World.lean ../lean/Axioms.lean ../lean/lean-toolchain bands.py bank.py cuts.py candidates.py beacons.py nist-certificate.pem pick.py throw.py read.py score.py shona.py extra.py envelope_check.py > ../locked/SHA256SUMS && sha256sum -c ../locked/SHA256SUMS | grep -vc OK

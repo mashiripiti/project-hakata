@@ -1,0 +1,19 @@
+name: Ledger
+on:
+  push: {branches: [main], paths: [locked/SHA256SUMS, RULES.md, "bank/**", "pool/**", "code/**", "lean/**", ".github/workflows/**"]}
+  schedule: [{cron: "50 3,9,15,21 * * *"}]     # completes the time stamps confirmed in the Bitcoin blockchain
+  workflow_dispatch: {}
+permissions: {contents: write, id-token: write, attestations: write}
+concurrency: {group: ledger}
+jobs:
+  ledger:                            # records each publication and requests its time stamp
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - if: github.event_name == 'push'
+        uses: actions/attest@v4
+        with: {subject-path: locked/SHA256SUMS}
+      - run: pip install -q -r code/requirements-ledger.txt && if [ "$GITHUB_EVENT_NAME" = push ]; then python3 code/ledger.py "$(git log -1 --format=%s)"; else python3 code/ledger.py --upgrade; fi && sh code/save.sh "Ledger"

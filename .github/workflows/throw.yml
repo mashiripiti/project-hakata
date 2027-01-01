@@ -1,0 +1,42 @@
+name: Execution on the quantum computer
+on:
+  workflow_run: {workflows: [Order of the questions], types: [completed]}
+  schedule: [{cron: "37 * * * *"}]   # continues after an interrupted run; no second job is sent
+  workflow_dispatch: {}
+permissions: {contents: write, id-token: write, attestations: write}
+concurrency: {group: throw}
+jobs:
+  throw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - id: ready
+        run: if [ -f locked/picked.json ] && [ ! -f locked/reading.tsv ] && [ -n "$KEY" ]; then echo "go=yes" >> "$GITHUB_OUTPUT"; else echo "Nothing to do. Picked:" $([ -f locked/picked.json ] && echo yes || echo no) "Read:" $([ -f locked/reading.tsv ] && echo yes || echo no) "Key:" $([ -n "$KEY" ] && echo yes || echo no); fi
+        env: {KEY: "${{ secrets.IBM_QUANTUM_TOKEN }}"}
+      - if: steps.ready.outputs.go == 'yes'
+        uses: actions/setup-python@v6
+        with: {python-version: "3.12"}
+      - if: steps.ready.outputs.go == 'yes'
+        name: Lean verifies the reading before the execution
+        run: curl -sSf https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain "$(cat lean/lean-toolchain)" && echo "$HOME/.elan/bin" >> "$GITHUB_PATH" && PATH="$HOME/.elan/bin:$PATH" sh code/check_reading.sh
+      - if: steps.ready.outputs.go == 'yes'
+        run: pip install -q qiskit==2.6.3 qiskit-ibm-runtime==0.53.0 -r code/requirements-ledger.txt && cd code && sha256sum -c ../locked/SHA256SUMS && if [ ! -f ../locked/throw.json ]; then python3 throw.py --send; fi
+        env: {IBM_QUANTUM_TOKEN: "${{ secrets.IBM_QUANTUM_TOKEN }}", IBM_QUANTUM_INSTANCE: open-instance}
+      - if: steps.ready.outputs.go == 'yes'
+        name: The number of the job is published and time-stamped before the result is requested
+        run: git pull -q --rebase --autostash origin main && python3 code/ledger.py "Job sent" && sh code/save.sh "Job sent"
+      - if: steps.ready.outputs.go == 'yes'
+        run: cd code && if [ ! -f ../locked/throw.json ]; then python3 throw.py --real; fi
+        env: {IBM_QUANTUM_TOKEN: "${{ secrets.IBM_QUANTUM_TOKEN }}", IBM_QUANTUM_INSTANCE: open-instance}
+      - if: always() && steps.ready.outputs.go == 'yes'
+        run: sh code/save.sh "Result of the execution"
+      - if: steps.ready.outputs.go == 'yes'
+        name: Lean computes the readings
+        run: cd lean && LEAN_PATH=. lean --run Reading.lean ../locked/picked.json ../locked/throw.json > ../locked/reading.tsv && cd ../code && python3 read.py ../locked/picked.json ../locked/throw.json | cmp - ../locked/reading.tsv
+      - if: steps.ready.outputs.go == 'yes'
+        uses: actions/attest@v4
+        with: {subject-path: "locked/throw.json, locked/job.json, locked/reading.tsv"}
+      - if: steps.ready.outputs.go == 'yes'
+        run: git pull -q --rebase --autostash origin main && python3 code/ledger.py "Execution and reading" && sh code/save.sh "Reading"

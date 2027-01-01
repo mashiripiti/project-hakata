@@ -8,7 +8,7 @@ not depend on this assumption (RULES.md, section 7). For series in per cent and 
 The value on a day is the last value dated on or before that day.
 
 Decimals. The cuts are rounded to the number of decimals that the source prints, or to fewer if a smaller number already gives steps of at most s/20. The rounded cuts must be strictly
-increasing. Each interval therefore contains at least one value that the source can print. A date for which this is not the case is excluded.
+increasing. Each interval therefore contains at least one number with the printed decimals. A date for which this is not the case is excluded.
 
 A series is excluded if one of these conditions is not met:
   its last value is dated on or after LATEST;   its values cover at least DAYS days before t0;   at least CHANGES changes over h days exist;

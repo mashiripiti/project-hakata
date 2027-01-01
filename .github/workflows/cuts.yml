@@ -1,7 +1,6 @@
 name: Cuts of the candidates
-on:
-  push: {branches: [main], paths: [code/cuts.py]}
-  workflow_dispatch: {}
+# Run once, before publication. The result is bank/cuts.json and is not computed again, because the sources revise their past values.
+on: {workflow_dispatch: {}}
 permissions: {contents: write}
 concurrency: {group: cuts}
 jobs:

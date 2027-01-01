@@ -1,0 +1,26 @@
+name: Proof and checks
+on: {push: {branches: [main]}, pull_request: {}, workflow_dispatch: {}}
+permissions: {contents: read}
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - uses: actions/setup-node@v5
+        with: {node-version: "22"}
+      - name: Install Lean 4, the version named in lean/lean-toolchain
+        run: curl -sSf https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain "$(cat lean/lean-toolchain)" && echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: cd code && sha256sum -c ../locked/SHA256SUMS
+      - name: Lean verifies the reading; Python and JavaScript agree
+        run: sh code/check_reading.sh
+      - run: pip install -q -r code/requirements.txt
+      - name: The candidates, selected again from the public question sets and numbered again, are the published ones
+        run: |
+          git clone -q --filter=blob:none --no-checkout https://github.com/forecastingresearch/forecastbench-datasets /tmp/source
+          cd /tmp/source && git sparse-checkout set datasets/question_sets datasets/resolution_sets && git checkout -q "$(sed -n 's/^COMMIT = "\(.*\)"/\1/p' "$GITHUB_WORKSPACE/code/bank.py")"
+          cd "$GITHUB_WORKSPACE/code" && python3 bank.py /tmp/source && python3 candidates.py && python3 build_dmn.py && git diff --exit-code ../bank ../pool ../lean
+      - run: cd code && python3 cuts.py --selftest && python3 check_table.py && python3 test_pick.py && python3 test_wait.py && python3 collect.py --selftest > /dev/null && python3 check_values.py
+      - run: cd code && python3 test_all.py && python3 extra.py --rehearsal && python3 shona.py --selftest && python3 shona.py --rehearsal && mkdir -p /tmp/trial/locked && cp -r ../bank /tmp/trial/ && cp ../locked/rehearsal_picked.json /tmp/trial/locked/picked.json && cp ../locked/rehearsal_throw.json /tmp/trial/locked/throw.json && python3 envelope_check.py /tmp/trial
+      - run: python3 code/manifest.py --check

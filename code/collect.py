@@ -7,12 +7,12 @@ Numbers. The observation is the value dated on the date of the question or, with
 and at the latest GRACE days after the date. If by then the last value is older than OLD days before the date, the series has ended and the question is void.
 The first source is the one from which the cuts were computed. From SECOND days after the date the second source, DBnomics, is asked if the first gives no value; it exists for the series of the European Central Bank only.
 Questions with the answer yes or no. The observation is the answer that ForecastBench records for the question in the answer file of its set. An answer other than 0 or 1 makes the question void.
-A question without an observation SHEET days after its date is listed in results/reading_sheet.csv for two readers."""
+A question without an observation SHEET days after its date, or on FINAL if that is earlier, is listed in results/reading_sheet.csv for two readers."""
 import csv, datetime as D, gzip, hashlib, json, os, subprocess, sys, time
 import cuts
 from bands import HERE
 ROOT = os.path.join(HERE, ".."); OUT = os.path.join(ROOT, "results/"); HEAD = ["id", "value", "dated", "read_on", "address", "sha256", "reader"]
-GRACE, OLD, SECOND, SHEET, LAST = 90, 31, 14, 100, "2028-04-30"; KEEP = 2_000_000       # answers above two million bytes are not stored, only their SHA-256 value
+GRACE, OLD, SECOND, SHEET, FINAL = 90, 31, 14, 100, "2028-04-15"; KEEP = 2_000_000       # of answers above two million bytes, and of all answers of FRED, only the SHA-256 value is stored
 ANSWERS = "https://raw.githubusercontent.com/forecastingresearch/forecastbench-datasets/main/datasets/resolution_sets/{}_resolution_set.json"
 day = lambda s: D.date.fromisoformat(s).toordinal()
 load = lambda f: json.load(open(os.path.join(ROOT, f)))
@@ -33,8 +33,9 @@ def read(q, who, get, kept):
     if code != 200: raise OSError(f"answer {code}")
     if who == "first source": return cuts.values(q["series"], body), body, u
     s = json.loads(body)["series"]["docs"][0]; return sorted((a, repr(v)) for a, v in zip(s["period"], s["value"]) if isinstance(v, (int, float))), body, u
-def store(i, b):
-    if len(b) <= KEEP: os.makedirs(OUT + "raw", exist_ok=True); open(f"{OUT}raw/{i}.gz", "wb").write(gzip.compress(b, mtime=0))
+def store(i, b, keep=True):
+    """The SHA-256 value of an answer. The answer itself is stored too, except answers of FRED, whose terms do not allow copies, and answers above KEEP bytes."""
+    if keep and len(b) <= KEEP: os.makedirs(OUT + "raw", exist_ok=True); open(f"{OUT}raw/{i}.gz", "wb").write(gzip.compress(b, mtime=0))
     return hashlib.sha256(b).hexdigest()
 def receive(u): time.sleep(cuts.PAUSE); return cuts.receive(u)
 def main(today, get=receive):
@@ -46,10 +47,10 @@ def main(today, get=receive):
         if str(i) in done or late < 0: continue
         for who in ["first source"] + (["second source"] if q["second"] and late >= SECOND else []):
             try: past, body, u = read(q, who, get, kept)
-            except Exception as e: print("not available:", i, q["series"], who, type(e).__name__, e); continue
+            except Exception as e: print("not available:", i, q["series"], who, type(e).__name__, *str(e).split(), late, "days late"); continue
             got = observation(past, q["date"], today)
             if got is None: continue
-            new.append([i, *(("void", "") if got == "void" else got), today, u, store(i, body), who]); print("read", *new[-1][:3], who); break
+            new.append([i, *(("void", "") if got == "void" else got), today, u, store(i, body, not q["series"].startswith("FRED/")), who]); print("read", *new[-1][:3], who); break
         else:
             if late >= SHEET: sheet.append([i, q["question"], q["unit"], q["date"], q["page"]])
     for i in p["yesno"]:
@@ -59,9 +60,9 @@ def main(today, get=receive):
         try:
             if u not in kept: kept[u] = get(u); kept[u] += ({(r["source"], str(r["id"])): r for r in json.loads(kept[u][1])["resolutions"]},) if kept[u][0] == 200 else ({},)
             r = kept[u][2].get((source, key))
-        except Exception as e: print("not available:", n, type(e).__name__, e); continue
+        except Exception as e: print("not available:", n, type(e).__name__, *str(e).split(), day(today) - day(q["closes"]), "days late"); continue
         if r and r["resolved"]: v = {0: "0", 1: "1"}.get(r["resolved_to"], "void"); new.append([n, v, r["resolution_date"], today, u, store(q["set"], kept[u][1]), "first source"]); print("read", n, v)
-        elif day(today) - day(q["closes"]) >= SHEET or today > LAST: sheet.append([n, q["question"], "yes or no", q["closes"], q["link"]])
+        elif day(today) - day(q["closes"]) >= SHEET or today >= FINAL: sheet.append([n, q["question"], "yes or no", q["closes"], q["link"]])
     if new:
         first = not os.path.exists(f)
         with open(f, "a", newline="") as h: w = csv.writer(h, lineterminator="\n"); [w.writerow(HEAD)] if first else None; w.writerows(new)

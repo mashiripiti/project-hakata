@@ -1,149 +1,168 @@
-kind,key,number,reason
-source,acled,2367,the values require an account
-source,kalshi,789,not accessible to the authors' tools
-source,serpapi,441,the values require an account
-source,wikipedia,2055,the answers are entries and not values of a series
-source,yfinance,2365,no documented public access to the values
-series,meteofrance/TEMPERATURE/celsius.07005.D,24,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07015.D,19,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07020.D,24,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07027.D,21,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07037.D,25,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07072.D,21,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07110.D,26,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07117.D,25,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07130.D,20,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07139.D,22,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07149.D,24,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07168.D,26,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07181.D,26,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07190.D,24,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07222.D,26,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07240.D,23,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07255.D,25,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07280.D,24,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07299.D,24,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07335.D,26,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07434.D,25,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07460.D,26,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07471.D,23,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07481.D,24,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07510.D,23,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07535.D,25,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07558.D,23,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07577.D,19,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07591.D,25,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07607.D,23,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07621.D,24,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07627.D,24,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07630.D,25,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07650.D,24,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07690.D,25,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07747.D,24,weather and climate
-series,meteofrance/TEMPERATURE/celsius.07761.D,25,weather and climate
-series,meteofrance/TEMPERATURE/celsius.61968.D,21,weather and climate
-series,meteofrance/TEMPERATURE/celsius.61970.D,24,weather and climate
-series,meteofrance/TEMPERATURE/celsius.61972.D,21,weather and climate
-series,meteofrance/TEMPERATURE/celsius.61976.D,22,weather and climate
-series,meteofrance/TEMPERATURE/celsius.61980.D,25,weather and climate
-series,meteofrance/TEMPERATURE/celsius.61996.D,21,weather and climate
-series,meteofrance/TEMPERATURE/celsius.61997.D,25,weather and climate
-series,meteofrance/TEMPERATURE/celsius.61998.D,22,weather and climate
-series,meteofrance/TEMPERATURE/celsius.67005.D,22,weather and climate
-series,meteofrance/TEMPERATURE/celsius.71805.D,25,weather and climate
-series,meteofrance/TEMPERATURE/celsius.78890.D,23,weather and climate
-series,meteofrance/TEMPERATURE/celsius.78894.D,24,weather and climate
-series,meteofrance/TEMPERATURE/celsius.78897.D,22,weather and climate
-series,meteofrance/TEMPERATURE/celsius.78925.D,26,weather and climate
-series,meteofrance/TEMPERATURE/celsius.81401.D,24,weather and climate
-series,meteofrance/TEMPERATURE/celsius.81405.D,23,weather and climate
-question,infer/1645,1,no entry in the answer file of its set
-question,manifold/2ESLt0g85E,1,answer already known
-question,manifold/5LPnglRlIO,1,"an accusation against, or the death of, a person or a company"
-question,manifold/5tK0oHHn2tP323Zoe9gK,1,answer already known
-question,manifold/5zz9QRdIRE,1,"an accusation against, or the death of, a person or a company"
-question,manifold/73hs13g73o,1,weather and climate
-question,manifold/8y8G08Kd0htIYK0zxKkA,1,"an accusation against, or the death of, a person or a company"
-question,manifold/AUzQClL5qt,1,answer already known
-question,manifold/HvTJLPAMNrSMoSORu3tm,1,answer already known
-question,manifold/Nu6SdtpOsy,1,answer already known
-question,manifold/OoV1VLIGNMqu9mywrvii,1,"an accusation against, or the death of, a person or a company"
-question,manifold/P0QQAtgRlh,1,weather and climate
-question,manifold/PZnRZhLUgt,1,weather and climate
-question,manifold/TwcEhhkPmLfsetnM6Rgw,1,"an accusation against, or the death of, a person or a company"
-question,manifold/Z5QA6NLz82,1,answer already known
-question,manifold/ckEThIMLfTNz2EO6R40V,1,estimate of the platform at most 0.01 or at least 0.99
-question,manifold/dI5U6ps6IP,1,answer already known
-question,manifold/dtdu9gymzw,1,answer already known
-question,manifold/iCMAzORT40D3CHL86NKn,1,"an accusation against, or the death of, a person or a company"
-question,manifold/kPfD0VG4TSxHBiKBEeaK,1,"an accusation against, or the death of, a person or a company"
-question,manifold/ppPhqSSddu,1,answer already known
-question,manifold/qjg1HKRCRs9DlEJJFc9Z,1,"an accusation against, or the death of, a person or a company"
-question,manifold/wrRZ4zwsh2GFJafcdZXr,1,"an accusation against, or the death of, a person or a company"
-question,metaculus/10766,1,estimate of the platform at most 0.01 or at least 0.99
-question,metaculus/10768,1,estimate of the platform at most 0.01 or at least 0.99
-question,metaculus/14025,1,no entry in the answer file of its set
-question,metaculus/15069,1,weather and climate
-question,metaculus/16469,1,estimate of the platform at most 0.01 or at least 0.99
-question,metaculus/17728,1,estimate of the platform at most 0.01 or at least 0.99
-question,metaculus/20056,1,estimate of the platform at most 0.01 or at least 0.99
-question,metaculus/25736,1,weather and climate
-question,metaculus/3410,1,weather and climate
-question,metaculus/36461,1,estimate of the platform at most 0.01 or at least 0.99
-question,metaculus/39134,1,"an accusation against, or the death of, a person or a company"
-question,metaculus/39820,1,estimate of the platform at most 0.01 or at least 0.99
-question,metaculus/41563,1,estimate of the platform at most 0.01 or at least 0.99
-question,metaculus/43288,1,estimate of the platform at most 0.01 or at least 0.99
-question,metaculus/43492,1,no entry in the answer file of its set
-question,metaculus/43885,1,answer already known
-question,metaculus/45426,1,answer already known
-question,metaculus/46453,1,estimate of the platform at most 0.01 or at least 0.99
-question,polymarket/0x010f3f24ab463669b4d3dee775864db64b2441f8fa7a34725765ff0d7c667ec8,1,answer already known
-question,polymarket/0x03fde736996d0923c485c3307e23bfd31c5ac0c8a769b237847a4656b64b7747,1,answer already known
-question,polymarket/0x08f1d018dc73d4df073a64f7184ab77aff8a977c076e28383a65394668a39be9,1,answer already known
-question,polymarket/0x0938f71f2b11cf2100995a150c0907aa72997745ab0257db7c2ac79dee73c525,1,estimate of the platform at most 0.01 or at least 0.99
-question,polymarket/0x14d327328063504ab74b2ab11fe68ad305525fafc70effcd5ba5c5c688971988,1,estimate of the platform at most 0.01 or at least 0.99
-question,polymarket/0x161a3a8957e8806beca905232081e27318688c51fc8c83d1a230ce97b7645e3e,1,answer already known
-question,polymarket/0x1cd3f72c814065a8f7f03ddfce24f7ae3018c0778e00546f52423e41de2c531f,1,answer already known
-question,polymarket/0x2692b8da9364e9a7a3585b9eba73c637f956770032c0cd64e6a326c7b55f3652,1,answer already known
-question,polymarket/0x357319ded51afc8843eb0ddcf345c2de1f7613e97357f7942e1e228961f4e723,1,answer already known
-question,polymarket/0x3a8209fbd45fef3be23fb3480eb1c961c85f7bdd07d4a3391f5949252156c594,1,estimate of the platform at most 0.01 or at least 0.99
-question,polymarket/0x4481fa628d6e78cabc77c609d125fe67bb8aaf2c95f8ce20039670d68632dc65,1,estimate of the platform at most 0.01 or at least 0.99
-question,polymarket/0x44f4b07cccdb47f7f9a0a8213d72b4402167810e662ec25b34d6ccc4a84347bf,1,answer already known
-question,polymarket/0x45645b3996c6170c477de5f81a04da30d0df6ebf01acb155733aed37458497c2,1,answer already known
-question,polymarket/0x4ab00a29b7f3d12114932a728eca136a00685176808ee001f0f375e6f0abb071,1,estimate of the platform at most 0.01 or at least 0.99
-question,polymarket/0x58c94dd67c4848dd7313ef0c349d04ccb98b7ac69cab85bcdee99ccef4bd668f,1,answer already known
-question,polymarket/0x58d5cc2bf06a3289b127049239aee051f3b941f219efebbca02d3f50f0eb2a64,1,answer already known
-question,polymarket/0x5eb61e7dedb37942b3985e83963df66c3ab6b9ea09f2b51951d456c2a8843d65,1,answer already known
-question,polymarket/0x5ff702efb31b542f132b928d0cdadb2427f75142741ec14bd2e091fa471afaaa,1,answer already known
-question,polymarket/0x6160c02bc34107f6f84ad8a9f1efd42c02e607fbcc154b720949231c5558acc2,1,answer already known
-question,polymarket/0x617291b57122421aa1e468a11fe03c9726a1d5ff5213b15cb7ac3c6cd8d6e9da,1,answer already known
-question,polymarket/0x6c200dae8b86d23a3e7c1a4c8e9e3b219deab1e7f28a4f3ce1797311f34ad6cd,1,answer already known
-question,polymarket/0x72c0fd1c5fcb47ccc431c1c8e5dbf1e7e4bf01b0bf9764ca144f6adbae4c4f7d,1,answer already known
-question,polymarket/0x76c1a69f2b0a7fcfa97b56ddbeaad1981a8cb3d8f24c1adce62ffa2d010ebbe0,1,answer already known
-question,polymarket/0x777c36cb439b5a8cf54d2449c2d355f91fc50d7c076caad4deaf97c749489392,1,estimate of the platform at most 0.01 or at least 0.99
-question,polymarket/0x7b56773c80336f8a7b31dea50da0f26c8457a943c4ec9a90a54cadbf35649a22,1,answer already known
-question,polymarket/0x885eda75b1174a0d10c01d5f7b3b0275dd9bbd7afa0994433985b26e6cd74ebd,1,answer already known
-question,polymarket/0x8873137326ba8fc08ddaa98d939b28b08fd84fef85a0677b755b729e0da0c5eb,1,answer already known
-question,polymarket/0x901069e588e30db185e9f45a2ce935083cf6123b8e265e33bc5404da98af30b2,1,estimate of the platform at most 0.01 or at least 0.99
-question,polymarket/0x908c76fd53e45b7b81a9634939d8e8c491e3f8be6a1f19e131ceb9f5784d6285,1,estimate of the platform at most 0.01 or at least 0.99
-question,polymarket/0x924150d8e5d4a19e390312a34f703b7898f117ede3e8832d7b245084fa53c3ee,1,answer already known
-question,polymarket/0x938e6a0a011f9534ffd2d86c65dde3aeb7c66ad06cee29ead70b832179c3b6de,1,answer already known
-question,polymarket/0x990d1d3e4d9b120eafce967dc06753b79aa0a6c6f4a92b528fb31fbb7bdb99be,1,estimate of the platform at most 0.01 or at least 0.99
-question,polymarket/0x9cf87b067740fc6c9cd1394bda541a3a05f2cc39b047df924923bce92505354c,1,estimate of the platform at most 0.01 or at least 0.99
-question,polymarket/0xaba4bb720c6c1b2e48087f5af4a57fd1e9f05814a936e9f6b1c37f10436a34fc,1,estimate of the platform at most 0.01 or at least 0.99
-question,polymarket/0xb3262c65463482cf51b081fb909ccc1c7ebd158260825e6566b09a052c418156,1,answer already known
-question,polymarket/0xbd1d0889e5037c451bb1e45163749786fe4acc10af2ab40477e7052766054712,1,answer already known
-question,polymarket/0xbdab12a222060b29a0238cbfff86c5108a31ee492ee67be3f292f8697eea7d31,1,answer already known
-question,polymarket/0xc2744f636bb3ca024f0e5286dab0944710de063a65783a62e86a7d4c194a4393,1,no entry in the answer file of its set
-question,polymarket/0xcd050c1af02067e33e03861ff6f67c1c85def8bf4bd196256e6d2b178509533b,1,estimate of the platform at most 0.01 or at least 0.99
-question,polymarket/0xd6118440343968bb7dba587482a24e77308f438df8f76077363249248e240ef5,1,answer already known
-question,polymarket/0xd76a7d5401b312feb1ad76024ae79a02e7d749b15ecbcee06300775b15556be7,1,answer already known
-question,polymarket/0xd7b639810b823140b574d19e3cf880a398503700dfc777a07357b0981d3b1c40,1,answer already known
-question,polymarket/0xd8e7df41df8b81692f2b6339d18cc16bfac611113595a85ea8f111c1bccc3662,1,estimate of the platform at most 0.01 or at least 0.99
-question,polymarket/0xd9bb376cf318f5628fa34f565145388ff998bef1310df78ea086c409cedbae81,1,"an accusation against, or the death of, a person or a company"
-question,polymarket/0xda7d0fff095ba30a8d8ab398386ee90f2788abc020f8b329e3ba307e4b684ee7,1,answer already known
-question,polymarket/0xe1e7ca8c2cfbb293055b116bb65724c6aa938211d65f82fc7ee6a3ec06ae8e23,1,answer already known
-question,polymarket/0xe67f4d31f0eba1b009b49d7a7739b2a5f53a2d7d979a0902b465a510492c33bb,1,weather and climate
-question,polymarket/0xe7a464eaf3aa5f378aeb08cef1d23ddb58f75b46aba414e8b66a2a451f168a7d,1,answer already known
-question,polymarket/0xf43533af06c909ce7813578cf4a428aee60d9d07ca96539c980ad90cd443721f,1,no entry in the answer file of its set
+kind,key,number,reason,text
+source,acled,2367,the values require an account,
+source,kalshi,789,not accessible to the authors' tools,
+source,serpapi,441,the values require an account,
+source,wikipedia,2055,the answers are entries and not values of a series,
+source,yfinance,2365,no documented public access to the values,
+series,meteofrance/TEMPERATURE/celsius.07005.D,24,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07015.D,19,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07020.D,24,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07027.D,21,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07037.D,25,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07072.D,21,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07110.D,26,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07117.D,25,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07130.D,20,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07139.D,22,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07149.D,24,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07168.D,26,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07181.D,26,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07190.D,24,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07222.D,26,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07240.D,23,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07255.D,25,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07280.D,24,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07299.D,24,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07335.D,26,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07434.D,25,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07460.D,26,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07471.D,23,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07481.D,24,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07510.D,23,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07535.D,25,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07558.D,23,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07577.D,19,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07591.D,25,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07607.D,23,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07621.D,24,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07627.D,24,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07630.D,25,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07650.D,24,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07690.D,25,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07747.D,24,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.07761.D,25,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.61968.D,21,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.61970.D,24,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.61972.D,21,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.61976.D,22,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.61980.D,25,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.61996.D,21,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.61997.D,25,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.61998.D,22,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.67005.D,22,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.71805.D,25,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.78890.D,23,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.78894.D,24,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.78897.D,22,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.78925.D,26,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.81401.D,24,weather and climate,
+series,meteofrance/TEMPERATURE/celsius.81405.D,23,weather and climate,
+question,infer/1645,1,no entry in the answer file of its set,"Will the S&P CoreLogic Case-Shiller Index, a measure of U.S. residential home costs, exceed 350 by July 2027?"
+question,manifold/0XWiAR0EbPj9dU0qNyIP,1,a period that ended on or before 1 January 2027,Will there be a premier league game broadcasted with AI commentators by 2027?
+question,manifold/2ESLt0g85E,1,answer already known,Will Anthropic become profitable this year?
+question,manifold/2ht096cAIg,1,a period that ended on or before 1 January 2027,Public LLM exceeds superforecaster on Forecast bench by EOY 2026?
+question,manifold/5LPnglRlIO,1,"an accusation against, or the death of, a person or a company",Jane Street guilty of Indian market manipulation or settles for $100M+?
+question,manifold/5WEpXLx31YdM11zOdo4h,1,a period that ended on or before 1 January 2027,Will we get AGI before 2027?
+question,manifold/5tK0oHHn2tP323Zoe9gK,1,answer already known,Will the king of Norway abdicate the throne?
+question,manifold/5zz9QRdIRE,1,"an accusation against, or the death of, a person or a company",Anyone indicted for insider trading or market manipulation for 4/7/25 events?
+question,manifold/6gnCqg2L6d,1,a period that ended on or before 1 January 2027,Will Iran strike US soil this year?
+question,manifold/73hs13g73o,1,a period that ended on or before 1 January 2027,Will the average global temperature in 2026 exceed 2025?
+question,manifold/8y8G08Kd0htIYK0zxKkA,1,"an accusation against, or the death of, a person or a company",Will Manchester City be severely punished by the Premier League?
+question,manifold/9me3qh2IBIDKFrp0WWP8,1,a period that ended on or before 1 January 2027,Will we discover alien life before 2027?
+question,manifold/AUzQClL5qt,1,answer already known,Will perpetual markets become a permanent feature of Manifold?
+question,manifold/CaD4fT57PQ2UbSKI64WV,1,a period that ended on or before 1 January 2027,Will more than half the US population actively work with AI daily by 2027?
+question,manifold/FWq4FWT8R5gqjiIrXKjR,1,a period that ended on or before 1 January 2027,Will Twitter incorporate a prediction market into its platform by 2027?
+question,manifold/Gew5KFUbMQ9NVM8cOQO9,1,a period that ended on or before 1 January 2027,Will a major video game released in 2026 have NPC dialogue generated on-the-fly by a Large Language Model?
+question,manifold/Hb1ObYB1ONHzFFNLacMR,1,a period that ended on or before 1 January 2027,"By the end of 2026, will we have transparency into any useful internal pattern within a Large Language Model whose semantics would have been unfamiliar to AI and cognitive science in 2006?"
+question,manifold/HvTJLPAMNrSMoSORu3tm,1,answer already known,Will Taylor Swift get married before Grand Theft Auto 6 releases?
+question,manifold/Nu6SdtpOsy,1,answer already known,Will SpaceX valuation drop by -50% or more from its ATH?
+question,manifold/OgUy9yu6Zy,1,a period that ended on or before 1 January 2027,Will the Russia-Ukraine war end before the end of 2026?
+question,manifold/OoV1VLIGNMqu9mywrvii,1,"an accusation against, or the death of, a person or a company","Will the Gaza death toll be over 150,000 at the end of the Israel-Hamas war"
+question,manifold/P0QQAtgRlh,1,weather and climate,Will this El Niño be the strongest ever recorded?
+question,manifold/PZnRZhLUgt,1,weather and climate,Will 2026 be the hottest year on record?
+question,manifold/QpEIX5tQfN5ZODbMztoB,1,a period that ended on or before 1 January 2027,"If Trump wins, will the US enter a recession [WARNING: as measured by Sahm rule] before 2027?"
+question,manifold/TwcEhhkPmLfsetnM6Rgw,1,"an accusation against, or the death of, a person or a company",King Charles abdicates before he dies
+question,manifold/Z5QA6NLz82,1,answer already known,"Will ""The Odyssey"" gross >$1 billion worldwide?"
+question,manifold/ckEThIMLfTNz2EO6R40V,1,estimate of the platform at most 0.01 or at least 0.99,Will Marc Andreessen be right that a replacement to the Francis Scott Key Bridge will not open before Mar 26 2027?
+question,manifold/dI5U6ps6IP,1,answer already known,Will an AI achieve >85% performance on the FrontierMath benchmark before 2028?
+question,manifold/dtdu9gymzw,1,answer already known,Will AI be Recursively Self Improving by mid 2026?
+question,manifold/fQwtApflMq8H2B0X9d9s,1,a period that ended on or before 1 January 2027,Will a significant AI generated meme occur before 2027?
+question,manifold/iCMAzORT40D3CHL86NKn,1,"an accusation against, or the death of, a person or a company",Will the GitHub Copilot Litigation Succeed?
+question,manifold/kPfD0VG4TSxHBiKBEeaK,1,"an accusation against, or the death of, a person or a company",Is Kim Dotcom a Russian agent?
+question,manifold/lUZch5zqZu,1,a period that ended on or before 1 January 2027,Will Venezuela become more authoritarian in 2026?
+question,manifold/ppPhqSSddu,1,answer already known,Will Navier-Stokes be considered solved on June 3th 2027?
+question,manifold/qjg1HKRCRs9DlEJJFc9Z,1,"an accusation against, or the death of, a person or a company",Will Israel be found Guilty of Genocide at the ICJ ?
+question,manifold/riNXTtjLmNOSxW1bLu8S,1,a period that ended on or before 1 January 2027,Will Vladimir Putin be the leader of Russia at the end of 2026?
+question,manifold/tL9A58CuLS,1,a period that ended on or before 1 January 2027,Will ANY DeepSeek model cause or materially enable a catastrophic risk by 2027?
+question,manifold/wrRZ4zwsh2GFJafcdZXr,1,a period that ended on or before 1 January 2027,Will Nintendo sue Ryujinx before the end of 2026?
+question,manifold/zSR2sCE6RC,1,a period that ended on or before 1 January 2027,Will the US experience a recession during 2026?
+question,metaculus/10766,1,estimate of the platform at most 0.01 or at least 0.99,Will Georgia control South Ossetia and Abkhazia before 2028?
+question,metaculus/10768,1,estimate of the platform at most 0.01 or at least 0.99,Will Russia lose control of the Kuril Islands before 2028?
+question,metaculus/14025,1,no entry in the answer file of its set,Will the Japan Self-Defense Forces have tested a Tomahawk missile by mid-2027?
+question,metaculus/15069,1,weather and climate,Will India’s climate-driven risk rise more than 10% in 2027 relative to 2022?
+question,metaculus/16469,1,estimate of the platform at most 0.01 or at least 0.99,"Will Meghan Markle's book be reported to have outsold Prince Harry's ""Spare"" within a year after its publication?"
+question,metaculus/17728,1,estimate of the platform at most 0.01 or at least 0.99,"Will OpenAI announce that it has solved the core technical challenges of superintelligence alignment by June 30, 2027?"
+question,metaculus/20056,1,estimate of the platform at most 0.01 or at least 0.99,Will Argentina fully dollarize its economy before 2028?
+question,metaculus/25736,1,weather and climate,Carbon capture: will there be a miniaturized assay to measure CO₂ absorption of water-based solvents before 2028?
+question,metaculus/3410,1,weather and climate,Will the average global CO₂ atmospheric concentration be less than 423.89 PPM over the 2024 to 2027 period (inclusive)?
+question,metaculus/36461,1,estimate of the platform at most 0.01 or at least 0.99,"Will minimum staffing standards for Long-Term Care Facilities of 3.48 hours per resident per day be in effect before May 11, 2027?"
+question,metaculus/39134,1,"an accusation against, or the death of, a person or a company",Will there be a major AI-related healthcare class action lawsuit before 2028?
+question,metaculus/39820,1,estimate of the platform at most 0.01 or at least 0.99,"Before June 2027, will a top-level French official publicly state that France will adopt a Sixth Republic?"
+question,metaculus/41563,1,estimate of the platform at most 0.01 or at least 0.99,Will the Insurrection Act or a state of martial law be declared in relation to the 2026 U.S. midterms?
+question,metaculus/43288,1,estimate of the platform at most 0.01 or at least 0.99,Will Nueva Pescanova's octopus farm gain regulatory approval in the Canary Islands before June 2027?
+question,metaculus/43492,1,no entry in the answer file of its set,Will a new cultivated meat product receive regulatory approval for commercial sale before July 2027?
+question,metaculus/43885,1,answer already known,"Will Spain hold a general election before May 23, 2027?"
+question,metaculus/45426,1,answer already known,Will any US federal or state government entity sue OpenAI over the July 2026 Hugging Face incident before July 2027?
+question,metaculus/46453,1,estimate of the platform at most 0.01 or at least 0.99,"Will the US federal government enter a shutdown before February 1, 2027?"
+question,polymarket/0x010f3f24ab463669b4d3dee775864db64b2441f8fa7a34725765ff0d7c667ec8,1,answer already known,Will Ken Sim win the 2026 Vancouver mayoral election?
+question,polymarket/0x03fde736996d0923c485c3307e23bfd31c5ac0c8a769b237847a4656b64b7747,1,answer already known,Will Avigdor Lieberman be the next Israeli Minister of Finance?
+question,polymarket/0x08f1d018dc73d4df073a64f7184ab77aff8a977c076e28383a65394668a39be9,1,answer already known,"Russia x Ukraine ceasefire agreement by September 30, 2027?"
+question,polymarket/0x0938f71f2b11cf2100995a150c0907aa72997745ab0257db7c2ac79dee73c525,1,estimate of the platform at most 0.01 or at least 0.99,Will the Democratic Party win the popular vote in the 2026 U.S. House of Representatives midterm elections by between 6% and 8%?
+question,polymarket/0x14d327328063504ab74b2ab11fe68ad305525fafc70effcd5ba5c5c688971988,1,a period that ended on or before 1 January 2027,Will Avengers: Doomsday have the best domestic opening weekend in 2026?
+question,polymarket/0x161a3a8957e8806beca905232081e27318688c51fc8c83d1a230ce97b7645e3e,1,answer already known,Will Hana Ghassan win the Governor of Pará election?
+question,polymarket/0x1cd3f72c814065a8f7f03ddfce24f7ae3018c0778e00546f52423e41de2c531f,1,answer already known,"Will Russia capture the Royal Café Alex in Kostyantynivka by March 31, 2027?"
+question,polymarket/0x2692b8da9364e9a7a3585b9eba73c637f956770032c0cd64e6a326c7b55f3652,1,answer already known,"Will no next Israeli Minister of National Security be appointed by February 28, 2027?"
+question,polymarket/0x357319ded51afc8843eb0ddcf345c2de1f7613e97357f7942e1e228961f4e723,1,answer already known,"Russia x Ukraine ceasefire agreement by January 31, 2027?"
+question,polymarket/0x3a8209fbd45fef3be23fb3480eb1c961c85f7bdd07d4a3391f5949252156c594,1,estimate of the platform at most 0.01 or at least 0.99,Will François Bayrou win the 2027 French presidential election?
+question,polymarket/0x4481fa628d6e78cabc77c609d125fe67bb8aaf2c95f8ce20039670d68632dc65,1,estimate of the platform at most 0.01 or at least 0.99,Will Juventus win the 2026-27 Serie A Championship?
+question,polymarket/0x44f4b07cccdb47f7f9a0a8213d72b4402167810e662ec25b34d6ccc4a84347bf,1,answer already known,Will Sanderson win the second-most votes in the 2026 Rio Grande do Sul Senate election?
+question,polymarket/0x45645b3996c6170c477de5f81a04da30d0df6ebf01acb155733aed37458497c2,1,answer already known,Will Morgan Wallen be the Billboard #1 top artist in 2026?
+question,polymarket/0x4ab00a29b7f3d12114932a728eca136a00685176808ee001f0f375e6f0abb071,1,estimate of the platform at most 0.01 or at least 0.99,Will China’s 2026 annual GDP growth (Y/Y) be between 4.0% and 5.0%?
+question,polymarket/0x58c94dd67c4848dd7313ef0c349d04ccb98b7ac69cab85bcdee99ccef4bd668f,1,answer already known,Will the Rams win the season series against the Cardinals during the 2026-27 NFL regular season?
+question,polymarket/0x58d5cc2bf06a3289b127049239aee051f3b941f219efebbca02d3f50f0eb2a64,1,answer already known,Will Magdalena Andersson be the next Prime Minister of Sweden?
+question,polymarket/0x5bfa38ded369d5a486eee25b8b31312bd53bc0b6dc6ab4dae7d3a4f98fb9e29a,1,a period that ended on or before 1 January 2027,Will Anthropic (ANT) Q4 revenue be above $22B?
+question,polymarket/0x5eb61e7dedb37942b3985e83963df66c3ab6b9ea09f2b51951d456c2a8843d65,1,answer already known,Will Dagmar Škodová Parmová be the next Mayor of České Budějovice?
+question,polymarket/0x5ff702efb31b542f132b928d0cdadb2427f75142741ec14bd2e091fa471afaaa,1,answer already known,Will Avengers: Doomsday be the #1 searched movie on Google this year?
+question,polymarket/0x6160c02bc34107f6f84ad8a9f1efd42c02e607fbcc154b720949231c5558acc2,1,answer already known,"Russia x Ukraine ceasefire agreement by May 31, 2027?"
+question,polymarket/0x617291b57122421aa1e468a11fe03c9726a1d5ff5213b15cb7ac3c6cd8d6e9da,1,answer already known,"Netanyahu out by March 31, 2027?"
+question,polymarket/0x6c200dae8b86d23a3e7c1a4c8e9e3b219deab1e7f28a4f3ce1797311f34ad6cd,1,answer already known,Will Chad Tracy be the next Red Sox manager?
+question,polymarket/0x72c0fd1c5fcb47ccc431c1c8e5dbf1e7e4bf01b0bf9764ca144f6adbae4c4f7d,1,answer already known,Will Shas be in the next Israeli government?
+question,polymarket/0x76c1a69f2b0a7fcfa97b56ddbeaad1981a8cb3d8f24c1adce62ffa2d010ebbe0,1,answer already known,Will Spider-Man: Brand New Day have the best domestic opening weekend in 2026?
+question,polymarket/0x777c36cb439b5a8cf54d2449c2d355f91fc50d7c076caad4deaf97c749489392,1,estimate of the platform at most 0.01 or at least 0.99,Will Manchester United win the 2026-27 English Premier League (EPL) Championship?
+question,polymarket/0x7b56773c80336f8a7b31dea50da0f26c8457a943c4ec9a90a54cadbf35649a22,1,answer already known,Will Itamar Ben Gvir be the next Israeli Minister of National Security?
+question,polymarket/0x885eda75b1174a0d10c01d5f7b3b0275dd9bbd7afa0994433985b26e6cd74ebd,1,answer already known,"Will no next Israeli Minister of Defense be appointed by February 28, 2027?"
+question,polymarket/0x8873137326ba8fc08ddaa98d939b28b08fd84fef85a0677b755b729e0da0c5eb,1,answer already known,Will Bezalel Smotrich be the next Israeli Minister of Finance?
+question,polymarket/0x8b995a0a121591b8a0b9a369d4bed21e53ec507aac4f6505faba995e5cb8049b,1,a period that ended on or before 1 January 2027,Will Anthropic (ANT) Q4 revenue be above $20.5B?
+question,polymarket/0x901069e588e30db185e9f45a2ce935083cf6123b8e265e33bc5404da98af30b2,1,estimate of the platform at most 0.01 or at least 0.99,Will Carlos de la Fuente Flores win the 2027 Nuevo León Governor Election?
+question,polymarket/0x908c76fd53e45b7b81a9634939d8e8c491e3f8be6a1f19e131ceb9f5784d6285,1,estimate of the platform at most 0.01 or at least 0.99,Will Paris Saint-Germain finish first in UCL league phase?
+question,polymarket/0x924150d8e5d4a19e390312a34f703b7898f117ede3e8832d7b245084fa53c3ee,1,answer already known,"Next Israeli government formed by February 28, 2027?"
+question,polymarket/0x938e6a0a011f9534ffd2d86c65dde3aeb7c66ad06cee29ead70b832179c3b6de,1,answer already known,Will Bad Bunny be the top artist for 2026?
+question,polymarket/0x990d1d3e4d9b120eafce967dc06753b79aa0a6c6f4a92b528fb31fbb7bdb99be,1,a period that ended on or before 1 January 2027,Will Strait of Hormuz traffic not return to normal in 2026?
+question,polymarket/0x9cf87b067740fc6c9cd1394bda541a3a05f2cc39b047df924923bce92505354c,1,estimate of the platform at most 0.01 or at least 0.99,Will Trump deport 500-600k people?
+question,polymarket/0x9f66a23ca0d5d66fd89b1b37868ef39885b0f36b6e2c8003bdd8239fd58300b6,1,a period that ended on or before 1 January 2027,Major volcano eruption (VEI ≥6) in 2026?
+question,polymarket/0xaba4bb720c6c1b2e48087f5af4a57fd1e9f05814a936e9f6b1c37f10436a34fc,1,estimate of the platform at most 0.01 or at least 0.99,Will François Asselineau win the 2027 French presidential election?
+question,polymarket/0xb3262c65463482cf51b081fb909ccc1c7ebd158260825e6566b09a052c418156,1,answer already known,Will Radomir Saičić win the next Serbia presidential election?
+question,polymarket/0xbd1d0889e5037c451bb1e45163749786fe4acc10af2ab40477e7052766054712,1,answer already known,Will the Baltimore Ravens win the 2027 NFL league championship?
+question,polymarket/0xbdab12a222060b29a0238cbfff86c5108a31ee492ee67be3f292f8697eea7d31,1,answer already known,"Russia x Ukraine ceasefire agreement by April 30, 2027?"
+question,polymarket/0xc2744f636bb3ca024f0e5286dab0944710de063a65783a62e86a7d4c194a4393,1,no entry in the answer file of its set,"Will Trump veto a bill by February 1, 2027?"
+question,polymarket/0xcd050c1af02067e33e03861ff6f67c1c85def8bf4bd196256e6d2b178509533b,1,estimate of the platform at most 0.01 or at least 0.99,Will Carole Delga win the 2027 French presidential election?
+question,polymarket/0xd6118440343968bb7dba587482a24e77308f438df8f76077363249248e240ef5,1,answer already known,Will New Orleans Saints win the 2026 NFC South?
+question,polymarket/0xd76a7d5401b312feb1ad76024ae79a02e7d749b15ecbcee06300775b15556be7,1,answer already known,Will Naftali Bennett be the next Israeli Minister of Finance?
+question,polymarket/0xd7b639810b823140b574d19e3cf880a398503700dfc777a07357b0981d3b1c40,1,answer already known,Will Avigdor Lieberman be the next Israeli Minister of Defense?
+question,polymarket/0xd8e7df41df8b81692f2b6339d18cc16bfac611113595a85ea8f111c1bccc3662,1,estimate of the platform at most 0.01 or at least 0.99,Will Los Angeles Rams win the 2027 NFL NFC Championship?
+question,polymarket/0xd9bb376cf318f5628fa34f565145388ff998bef1310df78ea086c409cedbae81,1,"an accusation against, or the death of, a person or a company","Will Alice Huang be federally charged by March 31, 2027?"
+question,polymarket/0xda7d0fff095ba30a8d8ab398386ee90f2788abc020f8b329e3ba307e4b684ee7,1,answer already known,Will the Fed Pause-Pause-Hike in the next three decisions (Oct-Dec-Jan)?
+question,polymarket/0xe1e7ca8c2cfbb293055b116bb65724c6aa938211d65f82fc7ee6a3ec06ae8e23,1,answer already known,"Will no next Israeli Minister of Finance be appointed by February 28, 2027?"
+question,polymarket/0xe67f4d31f0eba1b009b49d7a7739b2a5f53a2d7d979a0902b465a510492c33bb,1,weather and climate,Will 2026 be the hottest year on record?
+question,polymarket/0xe7a464eaf3aa5f378aeb08cef1d23ddb58f75b46aba414e8b66a2a451f168a7d,1,answer already known,"US x Iran diplomatic meeting by March 31, 2027?"
+question,polymarket/0xf43533af06c909ce7813578cf4a428aee60d9d07ca96539c980ad90cd443721f,1,no entry in the answer file of its set,Will Aida Hadžialić be the next Regional Board Chair of Region Stockholm?

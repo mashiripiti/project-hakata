@@ -1,0 +1,24 @@
+name: Observation
+on:
+  schedule: [{cron: "15 7 * * *"}]
+  workflow_dispatch: {}
+permissions: {contents: write, id-token: write, attestations: write}
+concurrency: {group: collect}
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - run: pip install -q -r code/requirements.txt -r code/requirements-ledger.txt
+      - id: read
+        run: set -o pipefail; cd code && python3 collect.py | tee "$RUNNER_TEMP/collect.log" && python3 score.py --json && if [ -n "$(git status --porcelain ../results)" ]; then echo "new=yes" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.read.outputs.new == 'yes'
+        uses: actions/attest@v4
+        with: {subject-path: "results/readings.csv, results/score.json"}
+      - if: steps.read.outputs.new == 'yes'
+        run: git pull -q --rebase --autostash origin main && python3 code/ledger.py "Values read, analysis updated" && sh code/save.sh "Values read"
+      - name: Alarm if a source has given no answer for a week after the date of a question; the observations of the day are already saved
+        run: if grep -E "^not available.* ([7-9]|[0-9]{2,}) days late" "$RUNNER_TEMP/collect.log"; then echo "::error::A source no longer answers. Its address or form may have changed. RULES.md, section 5, point 7."; exit 1; fi

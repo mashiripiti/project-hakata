@@ -1,0 +1,30 @@
+series,date,reason
+FRED/BAMLC0A2CAA,2027-01-18,the rounded cuts are not strictly increasing
+FRED/BAMLC0A2CAA,2027-01-23,the rounded cuts are not strictly increasing
+ECB/EXR/D.E02.BGN.NN00.A,,values cover fewer than 900 days
+ECB/EXR/D.H00.ATS.NN00.A,,fewer than 20 different values in two years
+ECB/EXR/D.H00.FRF.NN00.A,,fewer than 20 different values in two years
+ECB/EXR/D.H00.LUF.NN00.A,,fewer than 20 different values in two years
+ECB/EXR/D.H00.SIT.NN00.A,,fewer than 20 different values in two years
+ECB/EXR/D.H00.SKK.NN00.A,,fewer than 20 different values in two years
+ECB/EXR/D.H01.BGN.NN00.A,,values cover fewer than 900 days
+ECB/FM/D.U2.EUR.4F.KR.DFR.LEV,,fewer than 20 different values in two years
+ECB/FM/D.U2.EUR.4F.KR.MRR_RT.LEV,,fewer than 20 different values in two years
+FRED/CURRCIR,,no value dated on or after 2026-12-01
+FRED/DFEDTARL,,fewer than 20 different values in two years
+FRED/DFEDTARU,,fewer than 20 different values in two years
+FRED/DFF,,fewer than 20 different values in two years
+FRED/DPCREDIT,,fewer than 20 different values in two years
+FRED/DPRIME,,fewer than 20 different values in two years
+FRED/ECBDFR,,fewer than 20 different values in two years
+FRED/EFFR,,fewer than 20 different values in two years
+FRED/H41RESPPALDKNWW,,no value dated on or after 2026-12-01
+FRED/H41RESPPALDKXAWNWW,,no value dated on or after 2026-12-01
+FRED/IORB,,fewer than 20 different values in two years
+FRED/MMTY,,fewer than 20 different values in two years
+FRED/OBFR,,fewer than 20 different values in two years
+FRED/RRPONTSYAWARD,,fewer than 20 different values in two years
+FRED/SNDR,,fewer than 20 different values in two years
+FRED/WM1NS,,no value dated on or after 2026-12-01
+FRED/WM2NS,,no value dated on or after 2026-12-01
+FRED/WRMFNS,,no value dated on or after 2026-12-01

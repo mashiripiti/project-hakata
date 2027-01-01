@@ -17,6 +17,7 @@ NUMBER, BINARY = ("fred", "dbnomics"), ("polymarket", "metaculus", "manifold", "
 OTHER = {"kalshi": "not accessible to the authors' tools", "acled": "the values require an account", "serpapi": "the values require an account", "yfinance": "no documented public access to the values", "wikipedia": "the answers are entries and not values of a series"}
 WEATHER = re.compile(r"\b(temperatures?|hottest|coldest|warmest|climate|climate-driven|weather|hurricane|typhoons?|rainfall|snow(fall)?|drought|el ni[nñ]o|la ni[nñ]a|sea ice|global warming|co[2₂]|carbon|methane|emissions?)\b", re.I)
 ACCUSED = re.compile(r"\b(indicted|charged|guilty|convicted|arrested|prison|jail|sentenced|agent|sue[ds]?|lawsuit|litigation|punished|dies?|died|deaths?|assassinat\w*|killed)\b", re.I)
+ENDED = re.compile(r"\b(before|by)( the)?( (start|beginning) of)?( 1 January| January 1,?)? 2027\b|\b(in|during|by|before|EOY|end of) 2026\b(?![-–])|\bQ4\b|\bthis year\b", re.I)      # the text names a period that ended on or before 1 January 2027
 DATE = re.compile(r"\b(19|20)\d\d([-–]\d\d)?\b|\b(January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}\b")
 
 def sets(folder):
@@ -59,9 +60,9 @@ def build(folder):
     for (s, i), (due, q) in sorted(binary.items()):
         close = q["market_info_close_datetime"][:10]; r = answers.get((s, i, due)); text = " ".join(q["question"].split())
         if not FROM <= close <= CLOSE: continue
-        why = ("no entry in the answer file of its set" if r is None else "answer already known" if r["resolved"] else "weather and climate" if WEATHER.search(text)
+        why = ("no entry in the answer file of its set" if r is None else "answer already known" if r["resolved"] else "a period that ended on or before 1 January 2027" if ENDED.search(text) else "weather and climate" if WEATHER.search(text)
                else "an accusation against, or the death of, a person or a company" if ACCUSED.search(text) else "estimate of the platform at most 0.01 or at least 0.99" if not .01 < r["resolved_to"] < .99 else None)
-        if why: out.append(["question", f"{s}/{i}", 1, why]); continue
+        if why: out.append(["question", f"{s}/{i}", 1, why, text]); continue
         rule = q["market_info_resolution_criteria"].strip()
         yes.append(dict(key=f"{s}/{i}", question=text, closes=close, set=due, link=q["url"], estimate=round(r["resolved_to"], 4), estimate_of=r["resolution_date"], number=bool(re.search(r"\d", DATE.sub("", text))), rule="" if rule == "N/A" else rule))
     return series, kept, yes, out
@@ -70,7 +71,7 @@ def write(folder):
     series, kept, yes, out = build(folder); os.makedirs(OUT, exist_ok=True); table = lambda f: csv.writer(f, lineterminator="\n")
     json.dump(series, open(OUT + "series.json", "w"), ensure_ascii=False, indent=0, sort_keys=True); json.dump(yes, open(OUT + "binary.json", "w"), ensure_ascii=False, indent=0)
     with open(OUT + "pairs.csv", "w") as f: w = table(f); w.writerow(["series", "date", "sets"]); w.writerows([k, x, " ".join(v)] for k, x, v in kept)
-    with open(OUT + "left_out.csv", "w") as f: w = table(f); w.writerow(["kind", "key", "number", "reason"]); w.writerows(out)
+    with open(OUT + "left_out.csv", "w") as f: w = table(f); w.writerow(["kind", "key", "number", "reason", "text"]); w.writerows(r + [""] * (5 - len(r)) for r in out)
     print(len(series), "series,", len(kept), "pairs of a series and a date,", len(yes), "questions with the answer yes or no"); print(dict(Counter((r[0], r[3]) for r in out)))
 
 if __name__ == "__main__": write(sys.argv[1])
