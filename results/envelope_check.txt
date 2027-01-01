@@ -1,0 +1,2 @@
+quantum throw: agreement with the crowd 0.3409, p = 0.7415; distance from the middle 3.860, p = 0.1489
+control arm: agreement with the crowd 0.3469, p = 0.8719; distance from the middle 4.010, p = 0.5362
