@@ -44,6 +44,36 @@
    "sha256": "cba73b983648910fe5baabbfd0bd4dc96b9b89fe7bd5f7fd8ea9393df81b8a82"
   },
   {
+   "path": "code/device.py",
+   "description": "Record of the device: all shots in order, calibration, times; sends no job",
+   "bytes": 4362,
+   "sha256": "0e6d0dededd281476b6a5709405a706600281ccb1a7080e24e15c28adb4910f7"
+  },
+  {
+   "path": ".github/workflows/device.yml",
+   "description": "Makes the record of the device once, and the examination of section 10, point 9",
+   "bytes": 1798,
+   "sha256": "6436da020647a471f89af5f15f8559e86142b57a89ad58bbc7154b87a5793396"
+  },
+  {
+   "path": "DEVIATIONS.md",
+   "description": "Departures from the protocol, additions and repairs",
+   "bytes": 1292,
+   "sha256": "c23476ce7ffa35342daa4fe78ed12f098ec095ccd3e78838a7fa0ed41bdd379b"
+  },
+  {
+   "path": "AGENTS.md",
+   "description": "For programs that read or check this repository",
+   "bytes": 2490,
+   "sha256": "1d53c281d6702e6e3d34ea68a2e94d2bfd19f58d2787719e735352dcf90768a3"
+  },
+  {
+   "path": "REPORTING.md",
+   "description": "EPIFORGE 2020 and SPIRIT 2025, item by item, with what is missing",
+   "bytes": 8369,
+   "sha256": "6b5c5db2abffc68fe89c8c0455b1fa18e664a1cac27b60ceab13afc653278a21"
+  },
+  {
    "path": "CITATION.cff",
    "description": "Citation data",
    "bytes": 2059,
@@ -304,8 +334,8 @@
   {
    "path": "code/ledger.py",
    "description": "The record with time stamps",
-   "bytes": 3951,
-   "sha256": "11cb76a5782904c0577843bb1b9dbec3f184076b32ebd4435d67983006da8a00"
+   "bytes": 3997,
+   "sha256": "fa4a0b2dbc2d653da4e113347f0f954fc5ed97f99a0e91bbf4f62e71085edd18"
   },
   {
    "path": "code/save.sh",
@@ -364,8 +394,8 @@
   {
    "path": "code/manifest.py",
    "description": "This list",
-   "bytes": 11085,
-   "sha256": "05cea6fbe5771f0751f478e164bba1f0858e53679bd7c5893cfe3dccb9e1d289"
+   "bytes": 11755,
+   "sha256": "5e97ff59bae99ce1c73617eefe3f487f48b841c3a791e78636c4dfb261336699"
   },
   {
    "path": "code/requirements.txt",
@@ -453,6 +483,18 @@
   }
  ],
  "files_that_appear_during_the_study": [
+  {
+   "path": "locked/device.json",
+   "description": "Record of the device for the throw"
+  },
+  {
+   "path": "locked/device_time.json",
+   "description": "Machine time of the throw as settled by IBM"
+  },
+  {
+   "path": "results/envelope_check.txt",
+   "description": "Whether the throw looks chosen from many"
+  },
   {
    "path": "locked/SHA256SUMS",
    "description": "SHA-256 values of the files that do not change after publication"
