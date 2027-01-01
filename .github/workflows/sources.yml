@@ -1,0 +1,15 @@
+name: Availability of the sources
+on:
+  push: {branches: [main], paths: [".github/workflows/sources.yml", "code/collect.py"]}
+  workflow_dispatch: {}
+permissions: {contents: read}
+concurrency: {group: sources}
+jobs:
+  sources:                           # one series of each release at each of its sources, and the answer files of ForecastBench. No value of a date of the study is read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - run: cd code && if [ ! -f ../bank/candidates.json ]; then python3 candidates.py; fi && python3 collect.py --selftest | tail -1 && mkdir -p ../results && python3 collect.py --check
