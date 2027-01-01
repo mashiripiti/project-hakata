@@ -123,5 +123,26 @@
   "previous": "bd7b34ef9c25c5b321becdaf0a04aa7f858a8fde2ea4757065725ef3e04874ea",
   "stamp": "pending",
   "bitcoin_block": null
+ },
+ {
+  "entry": 5,
+  "what": "Record of the device: program, deviations, guide",
+  "written": "2027-01-01T18:17:50+00:00",
+  "set_off_by": "push",
+  "commit": "fdaf734f89fa8662942fa196dcddb10c604879ac",
+  "run": "https://github.com/mashiripiti/project-hakata/actions/runs/53179306826",
+  "changed": [
+   ".github/workflows/device.yml",
+   "AGENTS.md",
+   "DEVIATIONS.md",
+   "REPORTING.md",
+   "code/device.py",
+   "code/ledger.py",
+   "code/manifest.py"
+  ],
+  "fingerprint": "989a7dd2bccc8094ab2bdd60b91107b03346def58524edac0c31602651da4c05",
+  "previous": "41a649ac8e77ed85facd61b14c318f1237604f02763d08f81e531b8b3ce3277d",
+  "stamp": "pending",
+  "bitcoin_block": null
  }
 ]
