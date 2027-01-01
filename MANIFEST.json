@@ -44,6 +44,12 @@
    "sha256": "cba73b983648910fe5baabbfd0bd4dc96b9b89fe7bd5f7fd8ea9393df81b8a82"
   },
   {
+   "path": "code/archive.py",
+   "description": "Number, title and text of the monthly version",
+   "bytes": 5481,
+   "sha256": "da38e01592944ddb1028099df59eddd850ee0a4817dbdfdbd7076a176fa56e62"
+  },
+  {
    "path": "code/device.py",
    "description": "Record of the device: all shots in order, calibration, times; sends no job",
    "bytes": 4362,
@@ -58,8 +64,8 @@
   {
    "path": "DEVIATIONS.md",
    "description": "Departures from the protocol, additions and repairs",
-   "bytes": 1292,
-   "sha256": "c23476ce7ffa35342daa4fe78ed12f098ec095ccd3e78838a7fa0ed41bdd379b"
+   "bytes": 1548,
+   "sha256": "ef5e14a12d9e513187a86c98743de16675309ebedeafebd643bd854fa6b68e10"
   },
   {
    "path": "AGENTS.md",
@@ -394,8 +400,8 @@
   {
    "path": "code/manifest.py",
    "description": "This list",
-   "bytes": 11755,
-   "sha256": "5e97ff59bae99ce1c73617eefe3f487f48b841c3a791e78636c4dfb261336699"
+   "bytes": 11864,
+   "sha256": "760852aad70ff82b143a6c09aa828b0000fec817b88bdb482d61f8172a00913f"
   },
   {
    "path": "code/requirements.txt",
@@ -474,6 +480,12 @@
    "description": "Reads the published values every day",
    "bytes": 1397,
    "sha256": "3f280c80ffbe7e54de6ee3adf36d7b54f27f79c662d1757a98ea8faeaeeb6b32"
+  },
+  {
+   "path": ".github/workflows/archive.yml",
+   "description": "Publishes the monthly version",
+   "bytes": 1904,
+   "sha256": "0ecb840dbdb5bfa9d6cf4846ca6d88a5ac0b3f0d3ea8594e919c1ceaee18f6f0"
   },
   {
    "path": ".github/workflows/ledger.yml",

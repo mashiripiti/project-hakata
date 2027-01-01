@@ -1,0 +1,30 @@
+name: Monthly version
+on:
+  schedule: [{cron: "20 11 1 * *"}]     # the first day of each month, after the observation of the day
+  workflow_dispatch:
+    inputs:
+      publish: {description: "Publish the version. Without this the run is a trial and changes nothing.", type: boolean, default: false}
+permissions: {contents: write}
+concurrency: {group: archive}
+jobs:
+  version:                              # a release on GitHub; Zenodo archives each release under its own DOI
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with: {ref: main, fetch-depth: 0}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.13"}
+      - name: The closed files are unchanged and the ledger is intact; otherwise there is no version
+        run: (cd code && sha256sum --quiet -c ../locked/SHA256SUMS) && python3 code/ledger.py --check && python3 code/archive.py --selftest
+      - name: Number, title and text
+        run: python3 code/archive.py "$RUNNER_TEMP/version" && cat "$RUNNER_TEMP/version/text.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Line in ledger/versions.csv, every month; this commit also keeps the daily observation from being switched off after 60 days without one
+        if: github.event_name == 'schedule' || inputs.publish
+        run: python3 code/archive.py "$RUNNER_TEMP/version" --record && sh code/save.sh "Monthly version"
+      - name: Release, if a file has changed
+        if: github.event_name == 'schedule' || inputs.publish
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cd "$RUNNER_TEMP/version"
+          if [ "$(jq -r .new version.json)" != true ]; then echo "No new version."; exit 0; fi
+          gh release create "v$(jq -r .version version.json)" --repo "$GITHUB_REPOSITORY" --target "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD)" --title "$(jq -r .title version.json)" --notes-file text.md --latest
