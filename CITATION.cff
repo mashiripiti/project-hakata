@@ -6,6 +6,8 @@ type: software
 authors:
   - given-names: Ansa
     family-names: Fungurani
+    affiliation: "Independent researcher"
+    orcid: "https://orcid.org/0009-0008-8078-7566"
 repository-code: "https://github.com/mashiripiti/project-hakata"
 url: "https://project-hakata.pages.dev"
 license: AGPL-3.0-only

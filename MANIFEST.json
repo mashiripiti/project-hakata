@@ -82,14 +82,14 @@
   {
    "path": "CITATION.cff",
    "description": "Citation data",
-   "bytes": 2059,
-   "sha256": "56ab7051097478cf5afb03a3a242f454b2493e278a465cea2dbf59a2abbb89d9"
+   "bytes": 2152,
+   "sha256": "ab002a4e97378525e308ff38a4a682b6144726f52ae53406959a1e461c145893"
   },
   {
    "path": ".zenodo.json",
    "description": "Description of the archived record at Zenodo",
-   "bytes": 1980,
-   "sha256": "d7fa42b1554d4c62a20da7dab46a1c6c592b0cb2b1f5f2e64812392e18a4e137"
+   "bytes": 2059,
+   "sha256": "cc50295b13b57cb31e5b91bfa2a8076fc4cd438203692f5014f4a4f7170d558e"
   },
   {
    "path": "LICENSE",
