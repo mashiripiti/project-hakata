@@ -1,0 +1,58 @@
+{
+ "rehearsal": false,
+ "unread": 554,
+ "final": false,
+ "scores": {
+  "level": 0.01,
+  "second test": {
+   "questions": 1,
+   "mean_brier": 0.4307,
+   "mean_brier_by_chance": 0.333,
+   "p_brier": 0.68651,
+   "mean_brier_of_the_crowd": 0.0114,
+   "right_side": 0,
+   "paper_bets": {
+    "gain": -1.0,
+    "by_chance_95": [
+     -1.0,
+     0.12
+    ]
+   },
+   "voids": 0,
+   "level": 0.005,
+   "p_below_line": false
+  },
+  "second test, secondary": {
+   "questions with a number": {
+    "questions": 1,
+    "mean_brier": 0.4307,
+    "mean_brier_by_chance": 0.333,
+    "p_brier": 0.68651,
+    "mean_brier_of_the_crowd": 0.0114,
+    "right_side": 0,
+    "paper_bets": {
+     "gain": -1.0,
+     "by_chance_95": [
+      -1.0,
+      0.12
+     ]
+    }
+   },
+   "control arm": {
+    "questions": 1,
+    "mean_brier": 0.6104,
+    "mean_brier_by_chance": 0.333,
+    "p_brier": 0.81207,
+    "mean_brier_of_the_crowd": 0.0114,
+    "right_side": 0,
+    "paper_bets": {
+     "gain": -1.0,
+     "by_chance_95": [
+      -1.0,
+      0.12
+     ]
+    }
+   }
+  }
+ }
+}

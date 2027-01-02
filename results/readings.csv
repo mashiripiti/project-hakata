@@ -1,0 +1,4 @@
+id,value,dated,read_on,address,sha256,reader
+Y196,0,2026-12-31,2027-01-02,https://raw.githubusercontent.com/forecastingresearch/forecastbench-datasets/main/datasets/resolution_sets/2026-12-20_resolution_set.json,1264935313911230ba4d54786f077cc6273f64d8fe62bbf86ea9c4edf548e9c9,first source
+Y8,1,2027-01-02,2027-01-02,https://raw.githubusercontent.com/forecastingresearch/forecastbench-datasets/main/datasets/resolution_sets/2026-01-18_resolution_set.json,e2142d2bdc6c4716dc085c33def7adaa22236752d6717e66b4fb7a9c7c6c1aa4,first source
+Y152,0,2027-01-01,2027-01-02,https://raw.githubusercontent.com/forecastingresearch/forecastbench-datasets/main/datasets/resolution_sets/2026-11-08_resolution_set.json,a6bc7489070ccb404ca55cfb69e4ff51f006da9278971aa8bf249c12b99372be,first source
