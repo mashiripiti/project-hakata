@@ -179,5 +179,25 @@
   "previous": "9e0b6e026609383721cb8d0028c6b61c14a76ff7f5ca8dc21914d5ffdef0b327",
   "stamp": "confirmed",
   "bitcoin_block": 982682
+ },
+ {
+  "entry": 8,
+  "what": "Delimitations of the study and precedents, addition A5",
+  "written": "2027-01-02T11:27:44+00:00",
+  "set_off_by": "push",
+  "commit": "52b22a8c5b4c1e7a150d1eb83be6e71fd8133445",
+  "run": "https://github.com/mashiripiti/project-hakata/actions/runs/53290888382",
+  "changed": [
+   ".github/workflows/ledger.yml",
+   "DEVIATIONS.md",
+   "code/ledger.py",
+   "code/manifest.py",
+   "delimitations/notes.md",
+   "delimitations/precedents.md"
+  ],
+  "fingerprint": "7cb3bca0b15d7c9fb53391540968f544764f7ca71c460e66b0d8c8e7dde7718d",
+  "previous": "2e50109b91dab94b1afd066449091f022ca851caa9f76e9c62ba7e8ca6eb9dcb",
+  "stamp": "pending",
+  "bitcoin_block": null
  }
 ]
