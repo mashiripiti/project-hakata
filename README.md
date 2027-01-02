@@ -55,6 +55,7 @@ A control arm receives a second set of readings, computed from the same public r
 | `code/` | All programs in Python and shell, and one in JavaScript |
 | `results/` | Values read in 2027, stored answers of the sources, the analysis, the power calculation |
 | `ledger/` | The record of each step with its time stamps |
+| `delimitations/` | Delimitations of the study in numbered and dated notes, each with its evidence and the principal objection, and a list of precedents |
 | `MANIFEST.json` | Every file with its description, size and SHA-256 value, and the claims of the study with the program that checks each of them |
 | `CITATION.cff` | Citation data |
 

@@ -1,6 +1,6 @@
 name: Ledger
 on:
-  push: {branches: [main], paths: [locked/SHA256SUMS, RULES.md, "bank/**", "pool/**", "code/**", "lean/**", ".github/workflows/**"]}
+  push: {branches: [main], paths: [locked/SHA256SUMS, RULES.md, DEVIATIONS.md, "delimitations/**", "bank/**", "pool/**", "code/**", "lean/**", ".github/workflows/**"]}
   schedule: [{cron: "50 3,9,15,21 * * *"}]     # completes the time stamps confirmed in the Bitcoin blockchain
   workflow_dispatch: {}
 permissions: {contents: write, id-token: write, attestations: write}

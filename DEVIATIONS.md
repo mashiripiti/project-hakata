@@ -19,6 +19,7 @@ Analyses and records that the protocol does not mention. None has a part in the 
 | A2 | 1 January 2027 | Result of the examination named in section 10, point 9, whatever it is | `results/envelope_check.txt` |
 | A3 | 1 January 2027 | Two reporting guidelines answered item by item, with what the protocol does not state | `REPORTING.md` |
 | A4 | 1 January 2027 | A version on the first day of each month in which a file has changed, as a release that Zenodo archives; the number and the text are written by a program | `code/archive.py`, `.github/workflows/archive.yml`, `ledger/versions.csv` |
+| A5 | 2 January 2027 | Delimitations of the study in sixteen numbered and dated notes, written after the throw and before the first observation, and a list of seventeen precedents | `delimitations/notes.md`, `delimitations/precedents.md` |
 
 ## Repairs
 

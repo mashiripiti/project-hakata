@@ -40,8 +40,8 @@
   {
    "path": "README.md",
    "description": "Introduction",
-   "bytes": 14965,
-   "sha256": "cba73b983648910fe5baabbfd0bd4dc96b9b89fe7bd5f7fd8ea9393df81b8a82"
+   "bytes": 15121,
+   "sha256": "bdea8594f9f1fdf757cc365b8a0aa5b75408192dd58705f0a4ee59d3c3a20d63"
   },
   {
    "path": "code/archive.py",
@@ -64,8 +64,8 @@
   {
    "path": "DEVIATIONS.md",
    "description": "Departures from the protocol, additions and repairs",
-   "bytes": 1548,
-   "sha256": "ef5e14a12d9e513187a86c98743de16675309ebedeafebd643bd854fa6b68e10"
+   "bytes": 1789,
+   "sha256": "7fcc4ef55f04e095d2539849cc08c663a2626196f247ddef229e8cb6b0de352c"
   },
   {
    "path": "AGENTS.md",
@@ -102,6 +102,18 @@
    "description": "Creative Commons Attribution-ShareAlike 4.0, for the questions and texts",
    "bytes": 20137,
    "sha256": "23ee78c8bae49cf08ea2f0c84945c66b987ebe4520881fb51b3dad4fb43d07c2"
+  },
+  {
+   "path": "delimitations/notes.md",
+   "description": "Delimitations of the study in numbered and dated notes, each with its evidence and the principal objection",
+   "bytes": 46070,
+   "sha256": "6d8c49e20ff5169b35fc069266dccac6a24a042c119607c3a930d245d8b6a5cf"
+  },
+  {
+   "path": "delimitations/precedents.md",
+   "description": "Seventeen cases in which a component was separated from a practice and tested",
+   "bytes": 27335,
+   "sha256": "d05b1a92db41ff3e573994f1386725af5f2802791556c4708bd496618c863622"
   },
   {
    "path": "bank/candidates.csv",
@@ -340,8 +352,8 @@
   {
    "path": "code/ledger.py",
    "description": "The record with time stamps",
-   "bytes": 3997,
-   "sha256": "fa4a0b2dbc2d653da4e113347f0f954fc5ed97f99a0e91bbf4f62e71085edd18"
+   "bytes": 4019,
+   "sha256": "5146e7f8018f02a5d398fe41935dee237c9e0bb4dc3440b69939d06521465fe8"
   },
   {
    "path": "code/save.sh",
@@ -400,8 +412,8 @@
   {
    "path": "code/manifest.py",
    "description": "This list",
-   "bytes": 11864,
-   "sha256": "760852aad70ff82b143a6c09aa828b0000fec817b88bdb482d61f8172a00913f"
+   "bytes": 12113,
+   "sha256": "286d7774f52aad3d45ac7fa273744f8eb7fd58f9d8ee9c4135ea0ee06d65ecde"
   },
   {
    "path": "code/requirements.txt",
@@ -490,8 +502,8 @@
   {
    "path": ".github/workflows/ledger.yml",
    "description": "Records each publication",
-   "bytes": 1002,
-   "sha256": "5b5cc970f1ff3778767c75f3ed0146c90bc8b44f2958a5cf3591341123a19e7f"
+   "bytes": 1037,
+   "sha256": "3d05c02d20c5f2d6ac8f0f73ebcd78f6d792d43c593a629c0370ab191024b006"
   }
  ],
  "files_that_appear_during_the_study": [
