@@ -216,7 +216,7 @@
   ],
   "fingerprint": "d23e67f3610404378e5414c867db429d14dd01f0ea55b9edae411324a44a7819",
   "previous": "7cb3bca0b15d7c9fb53391540968f544764f7ca71c460e66b0d8c8e7dde7718d",
-  "stamp": "pending",
-  "bitcoin_block": null
+  "stamp": "confirmed",
+  "bitcoin_block": 982777
  }
 ]
